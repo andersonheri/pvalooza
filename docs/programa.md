@@ -1,6 +1,6 @@
 # Análise de Conteúdo Automatizada em R: texto, R e LLMs
 
-**Programa do curso · edição de janeiro de 2027**
+**Programa do curso · edição de fevereiro de 2027**
 
 ---
 
@@ -13,7 +13,7 @@
 | **Coordenação e docência** | Anderson Henrique (CEM/USP) |
 | **Apoio** | Monitores (a divulgar) |
 | **Modalidade** | Online, síncrona, pelo Google Meet |
-| **Datas** | 4 a 8 de janeiro de 2027 (segunda a sexta), a confirmar em dezembro de 2026 |
+| **Datas** | 15 a 19 de fevereiro de 2027 (segunda a sexta) |
 | **Carga horária** | 15 horas (5 encontros de 3h) |
 | **Turnos** | Manhã: 9h às 12h · Noite: 18h30 às 21h30 (horário de Brasília). Conteúdo idêntico nos dois turnos |
 | **Vagas** | 160 (80 por turno), por sorteio entre inscritos elegíveis, com cotas por região, nível acadêmico e raça, e paridade de gênero |
@@ -24,7 +24,7 @@
 | **Suporte** | Discussions e Issues do repositório no GitHub |
 | **Gravação** | As aulas não serão gravadas |
 | **Certificação** | Não há certificado nesta edição. Pode-se emitir declaração de participação, conforme demanda |
-| **Calendário de seleção** | Inscrições encerradas em 15 de novembro de 2026 · resultado do sorteio, por e-mail, até 20 de novembro · sorteados expressam interesse até 15 de dezembro · lista final de participantes até 27 de dezembro |
+| **Calendário de seleção** | Inscrições encerradas em 15 de novembro de 2026 · seleção concluída em 29 de dezembro · selecionados confirmam participação até 15 de janeiro de 2027 |
 
 ---
 
