@@ -25,7 +25,6 @@ page-layout: full
     <div class="pv-meta">
       <span><b>15 a 19 de fevereiro de 2027</b></span>
       <span><b>15 horas</b> · online, pelo Google Meet</span>
-      <span><b>160 vagas</b> · 80 por turno</span>
     </div>
     <span class="pv-botao encerrado" role="status">INSCRIÇÕES ENCERRADAS</span>
     <a class="pv-botao secundario" href="#lineup">VER O LINE-UP</a>
